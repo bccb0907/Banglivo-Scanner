@@ -1,0 +1,6 @@
+{
+  "name": "Banglivo Scanner",
+  "description": "CamScanner-style mobile document scanner with smart edge detection, Bangla OCR, PDF tools, and magic color enhancement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

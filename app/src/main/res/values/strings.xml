@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Banglivo Scanner</string>
+    <string name="camera_permission_required">Camera permission is required to scan physical documents.</string>
+</resources>
